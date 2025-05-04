@@ -14,8 +14,9 @@ curl -fsSL https://download.opensuse.org/repositories/home:guideos:universe/Debi
 #### To install all nassesary packages native to GuideOS
 
 ```
-sudo apt update
+sudo apt update && sudo apt upgrade
 ```
+
 ```
 sudo apt install guideos-version
 ```
