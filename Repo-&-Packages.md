@@ -1,4 +1,4 @@
-## :bangbang: Do not use this on any other Distro then Debian 12 (Trixie)
+## :bangbang: Do not use this on any other Distro then Debian 13 (Trixie)
 
 ### To enable all GuideOS mechanics the Repositories: Trixie, Universe and Cinnamon-Trixie are needed
 
