@@ -1,0 +1,21 @@
+GuideOS Trixie Build Repo
+
+### To enable all GuideOS mechanics the Repositories: Trixie, Universe and Cinnamon-Trixie are needed
+
+```
+echo 'deb http://download.opensuse.org/repositories/home:/guideos:/trixie/Debian_Testing/ /' | sudo tee /etc/apt/sources.list.d/home:guideos:trixie.list
+curl -fsSL https://download.opensuse.org/repositories/home:guideos:trixie/Debian_Testing/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home_guideos_trixie.gpg > /dev/null
+```
+```
+echo 'deb http://download.opensuse.org/repositories/home:/guideos:/universe/Debian_Testing/ /' | sudo tee /etc/apt/sources.list.d/home:guideos:universe.list
+curl -fsSL https://download.opensuse.org/repositories/home:guideos:universe/Debian_Testing/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home_guideos_universe.gpg > /dev/null
+```
+
+#### To install all nassesary packages native to GuideOS
+
+```
+sudo apt update
+```
+```
+sudo apt install guideos-version
+```
