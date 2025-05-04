@@ -1,4 +1,4 @@
-GuideOS Trixie Build Repo
+## :bangbang: Do not use this on any other Distro then Debian 12 (Trixie)
 
 ### To enable all GuideOS mechanics the Repositories: Trixie, Universe and Cinnamon-Trixie are needed
 
