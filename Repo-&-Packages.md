@@ -1,15 +1,25 @@
 ## :bangbang: Do not use this on any other Distro then Debian 13 (Trixie)
 
-### To enable all GuideOS mechanics the Repositories: Trixie, Universe and Cinnamon-Trixie are needed
+#### To enable all GuideOS mechanics the Repositories: Trixie, Universe and Cinnamon-Trixie are needed    
+    
+### Trixie Repo
 
 ```
 echo 'deb http://download.opensuse.org/repositories/home:/guideos:/trixie/Debian_Testing/ /' | sudo tee /etc/apt/sources.list.d/home:guideos:trixie.list
 curl -fsSL https://download.opensuse.org/repositories/home:guideos:trixie/Debian_Testing/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home_guideos_trixie.gpg > /dev/null
 ```
+    
+### Universe Repo
+
 ```
 echo 'deb http://download.opensuse.org/repositories/home:/guideos:/universe/Debian_Testing/ /' | sudo tee /etc/apt/sources.list.d/home:guideos:universe.list
 curl -fsSL https://download.opensuse.org/repositories/home:guideos:universe/Debian_Testing/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home_guideos_universe.gpg > /dev/null
 ```
+    
+### Cinnamon Repo
+```
+Not yet implemented
+```    
 
 #### To install all nassesary packages native to GuideOS
 
