@@ -20,7 +20,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:guideos:universe/Debi
 ```
 echo 'deb http://download.opensuse.org/repositories/home:/guideos:/cinnamon-trixie/Debian_Testing/ /' | sudo tee /etc/apt/sources.list.d/home:guideos:cinnamon-trixie.list
 curl -fsSL https://download.opensuse.org/repositories/home:guideos:cinnamon-trixie/Debian_Testing/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home_guideos_cinnamon-trixie.gpg > /dev/null```    
-
+```
 #### To install all nassesary packages native to GuideOS
 
 ```
